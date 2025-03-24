@@ -14,7 +14,7 @@ PossionDiskSampling: https://github.com/stephanbogner/godot-poisson-sampling
 tinyqueue code ported from : https://github.com/mourner/tinyqueue/tree/main
    Port of the code to gdscript. Used some of the test code as well.
 ## lineclip (License: ISC)
-lineclip: Port of javascript: https://github.com/mapbox/lineclip
+Port of javascript: https://github.com/mapbox/lineclip
    Port of the code to gdscript. Used some of the test code as well
 ## Polylabel (License: ICS)
 Polylabel: Code ported from: https://github.com/mapbox/polylabel
